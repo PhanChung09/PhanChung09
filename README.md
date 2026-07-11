@@ -1,11 +1,19 @@
-#### 🔭 I’m currently a MSBA student at David Eccle of Business School of the University of Utah , working on DWS- State of Utah
-#### 🌱 I’m currently learning Python, Databrick, Pyspark, Advance SQL 
-#### 👯**Looking to Collaborate:** On any junior-level data analysis, data engineering, or business intelligence projects.
-#### ⚡ **Fun Fact:** Building data pipelines by day, exploring the Wasatch mountains by weekend! 🏔️
+# Hi there, I'm Phan! 👋
+
+### 👩‍🎓 Data Analyst & Graduate Business Analytics Student at the David Eccles School of Business of the University of Utah
+
+- 💻 I’m currently working for the **State of Utah**
+- 🎓 Pursuing my **Master of Science in Business Analytics (MSBA)**
+- 💼 Focus on **Data Pioelines, SQL Optimization, Predictive Analytics, Databrick, Pyspark, Python**
+- ⚡ Fun fact **I love breaking down messy data into clean, structured stories**
+
+### 🚀 Highlighted Projects
+
+#### Ames Home Price Predictive Analysis
 
 
-<!--
-**PhanChung09/PhanChung09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
+<picture>
+ <source media="(prefers-color-scheme: dark)" srcset="YOUR-DARKMODE-IMAGE">
+ <source media="(prefers-color-scheme: light)" srcset="YOUR-LIGHTMODE-IMAGE">
+ <img alt="YOUR-ALT-TEXT" src="YOUR-DEFAULT-IMAGE">
+</picture>
