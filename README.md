@@ -30,7 +30,7 @@
 *Developed an end-to-end predictive machine learning framework to analyze credit risk using complex consumer data.*
 1. **Core Tasks:** Data cleaning, extensive feature engineering, and model optimization.
 2. **Tech Stack:** `Python`, `LightGBM`, `Pandas`, `Scikit-Learn`.
-3. * [🔗 View Repository](https://github.com/PhanChung09/ames-housing-analysis)
+3. * [Home Credit Default](https://github.com/PhanChung09/Home-Credit-Project)
 
 
 
