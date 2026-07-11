@@ -25,6 +25,8 @@
    * Encoded ordinal quality rankings into numeric scales to preserve structural weight.
 3. **Model Development & Tuning:** Evaluated multiple architectures, balancing bias and variance through rigorous hyperparameter optimization.
 4. * [Ames Housing Price Predictive Framework](https://github.com/PhanChung09/Ames-Housing-Analysis/tree/ames-housing-analysis)
+   * [Home Credit Default](https://github.com/PhanChung09/Home-Credit-Project)
+
 
 #### Home Credit Default Risk Framework
 *Developed an end-to-end predictive machine learning framework to analyze credit risk using complex consumer data.*
