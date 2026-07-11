@@ -24,7 +24,7 @@
    * Created unified interaction terms (e.g., combining `TotalBsmtSF`, `1stFlrSF`, and `2ndFlrSF` into a singular `TotalTotalSF` feature).
    * Encoded ordinal quality rankings into numeric scales to preserve structural weight.
 3. **Model Development & Tuning:** Evaluated multiple architectures, balancing bias and variance through rigorous hyperparameter optimization.
-4. * [🔗 View Repository](https://github.com/PhanChung09/ames-housing-analysis)
+4. * [Ames Housing Price Predictive Framework]((https://github.com/PhanChung09/Ames-Housing-Analysis/tree/ames-housing-analysis)
 
 #### Home Credit Default Risk Framework
 *Developed an end-to-end predictive machine learning framework to analyze credit risk using complex consumer data.*
