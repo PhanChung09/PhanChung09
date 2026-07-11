@@ -7,6 +7,8 @@
 - 💼 Focus on **Data Pipelines, SQL Optimization, Predictive Analytics, Databrick, Pyspark, Python**
 - ⚡ Fun fact **I love breaking down messy data into clean, structured stories**
   
+### 🛠 My Technical Toolkit
+
 | Rank | Languages |
 |-----:|---------------|
 |     1|  Python       |
@@ -22,11 +24,13 @@
    * Created unified interaction terms (e.g., combining `TotalBsmtSF`, `1stFlrSF`, and `2ndFlrSF` into a singular `TotalTotalSF` feature).
    * Encoded ordinal quality rankings into numeric scales to preserve structural weight.
 3. **Model Development & Tuning:** Evaluated multiple architectures, balancing bias and variance through rigorous hyperparameter optimization.
+4. * [🔗 View Repository](https://github.com/PhanChung09/ames-housing-analysis)
 
 #### Home Credit Default Risk Framework
 *Developed an end-to-end predictive machine learning framework to analyze credit risk using complex consumer data.*
 1. **Core Tasks:** Data cleaning, extensive feature engineering, and model optimization.
 2. **Tech Stack:** `Python`, `LightGBM`, `Pandas`, `Scikit-Learn`.
+3. * [🔗 View Repository](https://github.com/PhanChung09/ames-housing-analysis)
 
 
 
