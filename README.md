@@ -32,6 +32,9 @@
 2. **Tech Stack:** `Python`, `LightGBM`, `Pandas`, `Scikit-Learn`.
 3. [Home Credit Default](https://github.com/PhanChung09/Home-Credit-Project)
 
+#### Student Healths Prediction Kaggle Project
+[Student Health Prediction](https://github.com/PhanChung09/Data-Analysis)
+
 
 
 
