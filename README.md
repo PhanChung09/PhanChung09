@@ -25,7 +25,7 @@
 * Two models prediction :
    Model 1 (Base Chance — Logistic Regression): Predicts next-year band entry without contact for under-$1,200 givers using prior giving totals, giving level, band history/recency, soft-credit years, tenure (years_given), and a trial_era indicator (with person-clustered HC1 standard errors).
 •	Model 2 (Contact Uplift — Randomized Holdout): Estimates the causal effect of officer contact on adopted portfolio-year strata (1,500 nominations across 12 strata: 1,128 contacted, 372 held out).
-[PBS donor prediction](
+[PBS donor prediction](https://github.com/kuan51/pbs-donor-prediction)
 
 #### 2. Ames Home Price Predictive Analysis
 *Built a comprehensive end-to-end machine learning pipeline to predict residential property sale prices in Ames, IOWA. This project leverages advanced regression techniques and feature engineering to uncover the key drivers of real estate valuation.*
