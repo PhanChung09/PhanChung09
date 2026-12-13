@@ -35,7 +35,9 @@
 **b. Feature Engineering:** * Handled complex missing data fields using contextual imputation (e.g., filling missing garage features based on property type).
    * Ceated unified interaction terms (e.g., combining `TotalBsmtSF`, `1stFlrSF`, and `2ndFlrSF` into a singular `TotalTotalSF` feature).
    * Encoded ordinal quality rankings into numeric scales to preserve structural weight.
+     
 **c. Model Development & Tuning:** Evaluated multiple architectures, balancing bias and variance through rigorous hyperparameter optimization.
+
 **d. [Ames Housing Price Predictive Framework]**(https://github.com/PhanChung09/Ames-Housing-Analysis/tree/ames-housing-analysis)
  
 #### 3. Home Credit Default Risk Framework
