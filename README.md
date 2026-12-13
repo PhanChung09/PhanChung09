@@ -26,7 +26,8 @@
 - Separated direct payment revenue (92% of giving) from soft-credit recognition (8% of giving) and engineered trailing lookback aggregates (1-year, multi-year, and cumulative recognition) alongside log-transformed volume/count metrics and activity indicators.
 - Quarantined post-treatment cultivation flags (`selected`, `contacted`, `holdout`, `program_adopted`), un-dated current constituent snapshots, and raw identifiers to prevent target leakage.
 ** Model Development & Validation:** uvaluated Logistic Regression, Random Forest, and Gradient Boosting using a chronological split (training on FY2021–FY2024; holding out FY2025 to predict FY2026 outcomes) and 5-fold stratified cross-validation grouped by spouse-linked households (`Spouse Constituent ID`); selected Logistic Regression as the top baseline model (**0.9490 ROC AUC**, **0.3703 Average Precision**, and **91.6% Recall** on the FY2025 holdout).
-  [Individual PSB donor prediction](https://github.com/PhanChung09/PBS_Capstone-Project_Fall26/blob/main/Modelingupdated_PhanC.ipynb)
+  
+** [Individual PSB donor prediction](https://github.com/PhanChung09/PBS_Capstone-Project_Fall26/blob/main/Modelingupdated_PhanC.ipynb)
   
 **b. Group project notebook**: evaluates a data-driven outreach ranking workflow for PBS Utah aimed at growing donors in the $1,200 to $25,000 ("the band") giving tier to help offset a stated ~$230,000 annual CPB funding shortfall, using synthetic data and a teaching-invented officer cultivation trial
   *Two models prediction :*
