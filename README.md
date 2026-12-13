@@ -45,9 +45,9 @@
  
 #### 3. Home Credit Default Risk Framework
 *Developed an end-to-end predictive machine learning framework to analyze credit risk using complex consumer data.*
-a. **Core Tasks:** Data cleaning, extensive feature engineering, and model optimization.
-b. **Tech Stack:** `Python`, `LightGBM`, `Pandas`, `Scikit-Learn`.
-c. [Home Credit Default](https://github.com/PhanChung09/Home-Credit-Project)
+**a. Core Tasks:** Data cleaning, extensive feature engineering, and model optimization.
+**b. Tech Stack:** `Python`, `LightGBM`, `Pandas`, `Scikit-Learn`.
+**c.** [Home Credit Default](https://github.com/PhanChung09/Home-Credit-Project)
 
 #### 4.Student Healths Prediction Kaggle Project
 [Student Health Prediction](https://github.com/PhanChung09/Data-Analysis)
