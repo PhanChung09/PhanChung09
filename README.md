@@ -18,10 +18,10 @@
 ### 🚀 Highlighted Projects
 
 #### 1. PBS donor prediction
- a. **Personal notebook:** identifying prospective major donors at tiers giving level ($1,000+, $5,000+, $10,000+, $15,000+) from a severely imbalanced dataset where 99% of donors are non-major donors
+ 1. **Personal notebook:** identifying prospective major donors at tiers giving level ($1,000+, $5,000+, $10,000+, $15,000+) from a severely imbalanced dataset where 99% of donors are non-major donors
 ** Technique: using gradient boosted decision trees structure as an ordinal binary classification pipeline.
   [Individual PSB donor prediction](
- b. **Group project notebook**: evaluates a data-driven outreach ranking workflow for PBS Utah aimed at growing donors in the $1,200 to $25,000 ("the band") giving tier to help offset a stated ~$230,000 annual CPB funding shortfall, using synthetic data and a teaching-invented officer cultivation trial
+ 2 . **Group project notebook**: evaluates a data-driven outreach ranking workflow for PBS Utah aimed at growing donors in the $1,200 to $25,000 ("the band") giving tier to help offset a stated ~$230,000 annual CPB funding shortfall, using synthetic data and a teaching-invented officer cultivation trial
   ** Two models prediction :
    Model 1 (Base Chance — Logistic Regression): Predicts next-year band entry without contact for under-$1,200 givers using prior giving totals, giving level, band history/recency, soft-credit years, tenure (years_given), and a trial_era indicator (with person-clustered HC1 standard errors).
    Model 2 (Contact Uplift — Randomized Holdout): Estimates the causal effect of officer contact on adopted portfolio-year strata (1,500 nominations across 12 strata: 1,128 contacted, 372 held out).
