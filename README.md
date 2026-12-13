@@ -17,7 +17,17 @@
 
 ### 🚀 Highlighted Projects
 
-#### 1. Ames Home Price Predictive Analysis
+#### 1. PBS donor prediction
+* Personal notebook: identifying prospective major donors at tiers giving level ($1,000+, $5,000+, $10,000+, $15,000+) from a severely imbalanced dataset where 99% of donors are non-major donors
+* Technique: using gradient boosted decision trees structure as an ordinal binary classification pipeline.
+  [Individual PSB donor prediction](
+* Group project notebook: evaluates a data-driven outreach ranking workflow for PBS Utah aimed at growing donors in the $1,200 to $25,000 ("the band") giving tier to help offset a stated ~$230,000 annual CPB funding shortfall, using synthetic data and a teaching-invented officer cultivation trial
+* Two models prediction :
+   Model 1 (Base Chance — Logistic Regression): Predicts next-year band entry without contact for under-$1,200 givers using prior giving totals, giving level, band history/recency, soft-credit years, tenure (years_given), and a trial_era indicator (with person-clustered HC1 standard errors).
+•	Model 2 (Contact Uplift — Randomized Holdout): Estimates the causal effect of officer contact on adopted portfolio-year strata (1,500 nominations across 12 strata: 1,128 contacted, 372 held out).
+[PBS donor prediction](
+
+#### 2. Ames Home Price Predictive Analysis
 *Built a comprehensive end-to-end machine learning pipeline to predict residential property sale prices in Ames, IOWA. This project leverages advanced regression techniques and feature engineering to uncover the key drivers of real estate valuation.*
 1. **Exploratory Data Analysis (EDA):** Identified and treated extreme outliers (such as properties with massive living areas but low sale prices) and analyzed target variable distribution (applying log-transformations to handle skewness).
 2. **Feature Engineering:** * Handled complex missing data fields using contextual imputation (e.g., filling missing garage features based on property type).
@@ -26,13 +36,13 @@
 3. **Model Development & Tuning:** Evaluated multiple architectures, balancing bias and variance through rigorous hyperparameter optimization.
 4. [Ames Housing Price Predictive Framework](https://github.com/PhanChung09/Ames-Housing-Analysis/tree/ames-housing-analysis)
  
-#### 2. Home Credit Default Risk Framework
+#### 3. Home Credit Default Risk Framework
 *Developed an end-to-end predictive machine learning framework to analyze credit risk using complex consumer data.*
 1. **Core Tasks:** Data cleaning, extensive feature engineering, and model optimization.
 2. **Tech Stack:** `Python`, `LightGBM`, `Pandas`, `Scikit-Learn`.
 3. [Home Credit Default](https://github.com/PhanChung09/Home-Credit-Project)
 
-#### Student Healths Prediction Kaggle Project
+#### 4.Student Healths Prediction Kaggle Project
 [Student Health Prediction](https://github.com/PhanChung09/Data-Analysis)
 
 
