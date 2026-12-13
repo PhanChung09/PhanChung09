@@ -29,11 +29,11 @@
 
 #### 2. Ames Home Price Predictive Analysis
 *Built a comprehensive end-to-end machine learning pipeline to predict residential property sale prices in Ames, IOWA. This project leverages advanced regression techniques and feature engineering to uncover the key drivers of real estate valuation.*
-- a. **Exploratory Data Analysis (EDA):** Identified and treated extreme outliers (such as properties with massive living areas but low sale prices) and analyzed target variable distribution (applying log-transformations to handle skewness).
-b. **Feature Engineering:** * Handled complex missing data fields using contextual imputation (e.g., filling missing garage features based on property type).
+- a.  **Exploratory Data Analysis (EDA):** Identified and treated extreme outliers (such as properties with massive living areas but low sale prices) and analyzed target variable distribution (applying log-transformations to handle skewness).
+-b. **Feature Engineering:** * Handled complex missing data fields using contextual imputation (e.g., filling missing garage features based on property type).
    * Created unified interaction terms (e.g., combining `TotalBsmtSF`, `1stFlrSF`, and `2ndFlrSF` into a singular `TotalTotalSF` feature).
    * Encoded ordinal quality rankings into numeric scales to preserve structural weight.
-c. **Model Development & Tuning:** Evaluated multiple architectures, balancing bias and variance through rigorous hyperparameter optimization.
+-c. **Model Development & Tuning:** Evaluated multiple architectures, balancing bias and variance through rigorous hyperparameter optimization.
 d. [Ames Housing Price Predictive Framework](https://github.com/PhanChung09/Ames-Housing-Analysis/tree/ames-housing-analysis)
  
 #### 3. Home Credit Default Risk Framework
