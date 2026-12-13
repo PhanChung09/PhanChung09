@@ -27,14 +27,14 @@
 - Quarantined post-treatment cultivation flags (`selected`, `contacted`, `holdout`, `program_adopted`), un-dated current constituent snapshots, and raw identifiers to prevent target leakage.
 ** Model Development & Validation:** uvaluated Logistic Regression, Random Forest, and Gradient Boosting using a chronological split (training on FY2021–FY2024; holding out FY2025 to predict FY2026 outcomes) and 5-fold stratified cross-validation grouped by spouse-linked households (`Spouse Constituent ID`); selected Logistic Regression as the top baseline model (**0.9490 ROC AUC**, **0.3703 Average Precision**, and **91.6% Recall** on the FY2025 holdout).
   
-##### [Individual PSB donor prediction](https://github.com/PhanChung09/PBS_Capstone-Project_Fall26/blob/main/Modelingupdated_PhanC.ipynb)
+**- [Individual PSB donor prediction](https://github.com/PhanChung09/PBS_Capstone-Project_Fall26/blob/main/Modelingupdated_PhanC.ipynb)**
   
 **b. Group project notebook**: evaluates a data-driven outreach ranking workflow for PBS Utah aimed at growing donors in the $1,200 to $25,000 ("the band") giving tier to help offset a stated ~$230,000 annual CPB funding shortfall, using synthetic data and a teaching-invented officer cultivation trial
   *Two models prediction :*
   - Model 1 (Base Chance — Logistic Regression): Predicts next-year band entry without contact for under-$1,200 givers using prior giving totals, giving level, band history/recency, soft-credit years, tenure (years_given), and a trial_era indicator (with person-clustered HC1 standard errors).
   - Model 2 (Contact Uplift — Randomized Holdout): Estimates the causal effect of officer contact on adopted portfolio-year strata (1,500 nominations across 12 strata: 1,128 contacted, 372 held out).
    
- **c.** [PBS donor prediction](https://github.com/kuan51/pbs-donor-prediction)
+ **c.** [Group PBS donor prediction](https://github.com/kuan51/pbs-donor-prediction)
 
 #### 2. Ames Home Price Predictive Analysis
 *Built a comprehensive end-to-end machine learning pipeline to predict residential property sale prices in Ames, IOWA. This project leverages advanced regression techniques and feature engineering to uncover the key drivers of real estate valuation.*
