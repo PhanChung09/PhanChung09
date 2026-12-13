@@ -41,7 +41,7 @@
      
 **c. Model Development & Tuning:** Evaluated multiple architectures, balancing bias and variance through rigorous hyperparameter optimization.
 
-**d.** [Ames Housing Price Predictive Framework]([https://github.com/PhanChung09/Ames-Housing-Analysis/tree/ames-housing-analysis](https://github.com/PhanChung09/Ames-Housing-Analysis/blob/ames-housing-analysis/AmesHousing_ChungPhan.ipynb)
+**d.** [Ames Housing Price Predictive Framework](https://github.com/PhanChung09/Ames-Housing-Analysis/blob/ames-housing-analysis/AmesHousing_ChungPhan.ipynb)
  
 #### 3. Home Credit Default Risk Framework
 *Developed an end-to-end predictive machine learning framework to analyze credit risk using complex consumer data.*
